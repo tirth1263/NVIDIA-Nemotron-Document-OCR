@@ -1,0 +1,12 @@
+[project]
+name = "nvidia-nemotron-document-ocr"
+version = "1.0.0"
+description = "Fast OCR-based document & image processing app powered by Nebius Token Factory and NVIDIA's Nemotron-Nano vision-language model"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.38.0",
+    "openai>=1.40.0",
+    "pymupdf>=1.24.0",
+    "python-dotenv>=1.0.0",
+]
